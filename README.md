@@ -40,7 +40,7 @@ While these findings suggest that multi-task learning does not inherently improv
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/alessandroardenghi/MultiTaskDeiT.git
+   git clone https://github.com/RoccoGiampetruzzi/MultiTaskDeiT.git
    cd MultiTaskDeiT
    ```
 2. Create a new conda environment: 
@@ -78,11 +78,12 @@ Choose one of the following options (the following scripts will download, prepro
     ./dataset_preprocessing_functions/preprocess_coco.sh
     ``` 
 **Pretrained Weights:** 
-- Download link for pretrained model weights:
-   -  [MultiTaskDeiT Model Weights](https://github.com/alessandroardenghi/MultiTaskDeiT/releases/download/v1.0/MultiTaskDeiT.pth)
-   -  [Single-Head Colorization Model Weights](https://github.com/alessandroardenghi/MultiTaskDeiT/releases/download/v1.0.0/coloring_single_head.pth)
-   -  [Single-Head Jigsaw Reconstruction Model Weights](https://github.com/alessandroardenghi/MultiTaskDeiT/releases/download/v1.0.1/jigsaw_3x3_single_head.pth)
-   -  [Single-Head Classification Model Weights](https://github.com/alessandroardenghi/MultiTaskDeiT/releases/download/v1.0.2/classification_single_head.pth)
+Download links for pretrained model weights:
+
+- [MultiTaskDeiT Model Weights](https://github.com/RoccoGiampetruzzi/MultiTaskDeiT/releases/download/v1.0/MultiTaskDeiT.pth)
+- [Single-Head Colorization Model Weights](https://github.com/RoccoGiampetruzzi/MultiTaskDeiT/releases/download/v1.0.0/coloring_single_head.pth)
+- [Single-Head Jigsaw Reconstruction Model Weights](https://github.com/RoccoGiampetruzzi/MultiTaskDeiT/releases/download/v1.0.1/jigsaw_3x3_single_head.pth)
+- [Single-Head Classification Model Weights](https://github.com/RoccoGiampetruzzi/MultiTaskDeiT/releases/download/v1.0.2/classification_single_head.pth)
 
 
 
